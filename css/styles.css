@@ -1,0 +1,452 @@
+/* =================== GENERAL =======================*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color:#eadfe541; 
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    line-height: 1.6;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    /* display: flex;
+    flex-direction: column;
+    */
+}
+
+
+
+/* ==============================HEADER =========================*/
+
+
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin:0 auto;
+    padding: 14px 20px;
+    background-color:rgba(210, 193, 170);
+  
+}
+
+.nav-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+}
+
+.nav-links a{
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    color: black;
+}
+
+.nav-links a:hover{
+    color: #d43e93a7;
+   
+}
+.logo{
+    width:350px;
+    height: auto;
+}
+header nav div .activo{
+    color: #d43e93a7;
+}
+
+/* =================SECCION INICIO========================*/
+
+.hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:rgba(240, 238, 230, 0.66); 
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    
+
+
+}
+
+.hero-contenido{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin: 50px;
+    max-width: 650px;
+    border-right: 1px solid black;
+}
+
+
+.hero-image{
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+    /* border-left: 1px solid black; */
+
+
+
+}
+
+.hero-image img{
+    width: 600px;
+    height:auto;
+    border: 2px solid rgba(128, 128, 128, 0.363);
+    cursor: pointer;
+    transition: all 3s ease-in-out ; 
+}
+
+.hero-image img:hover{
+    transform: scale(0.7);
+    transition: all 3s ease-in-out;
+ }
+
+
+
+
+.etiqueta{
+   display: flex;
+    color: rgba(136, 57, 57, 0.825);
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+.hero h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem ;
+    line-height: 0.9;
+    text-transform: uppercase;
+    letter-spacing: normal;
+    margin-right: 40px;
+    margin-bottom: 30px;
+ 
+   
+}
+.hero h1{
+    margin: 14px 0 24px;
+    font-size: 3rem; 
+    line-height: 0.9;
+    letter-spacing: -4px;
+    /* text-transform: uppercase; */
+}
+
+.hero h1 span{
+    color:rgb(156, 63, 122);
+}
+
+.hero p{
+    font-weight: 800;
+    color: #4220206d;
+}
+
+
+
+/* .boton{
+
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    text-decoration: none;
+    margin-top: 20px;
+    padding: 14px;
+    width: 70%;  
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px ;
+    background-color: #685555a4;
+    border-radius: 50px;
+    color: #9911358f;
+}
+
+.boton:hover{
+    background-color: rgb(159, 116, 94);
+    color: antiquewhite;
+    transition: all 0.3s ease-in-out;
+} */
+
+
+
+/* ================SECCION DE PRODUCTOS===================== */
+
+.menu-contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    width: 100%;
+}
+.menu-sub{
+   margin-top: 50px;
+   margin-bottom: 25px;
+   font-weight: 700;
+   font-size: 1.5rem;
+   font-family:Arial;
+
+}
+.cards{
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content:space-around;
+    align-self: center;
+}
+
+
+
+.icono{
+    width: 400px;
+    height:200px;
+    transition: all 2s ease-in-out; 
+}
+.icono:hover{
+    transition: all 1s ease-in-out; 
+    opacity:0.5;
+}
+
+
+.product-card{
+    background: white;
+    padding: 34px;
+    border-radius: 24px;
+    margin: 5px 10px;
+    border:1px solid rgba(60, 60, 60, 0.167);
+    cursor: pointer;
+}
+
+.product-card h2{
+    margin-bottom: 10px;
+    color: burlywood;
+    font-size: 1.5rem;
+}
+.product-card p{
+    margin-bottom: 10px;
+    color: grey;
+}
+.precio{
+    color:rgb(156, 63, 122);
+    font-weight: 700;
+}
+
+
+
+/* ============================PRODUCTOS PANES Y DESAYUNO0============================ */
+
+
+.seccion-panes{
+    display: flex;
+    flex-direction:column;
+    justify-content: space-around;
+    text-align: center;
+    width: 100%;
+    background-color:rgba(240, 238, 230, 0.66);
+   
+}
+.subtitulo{
+    margin-top: 50px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 1.5rem;
+    font-family:Arial;
+    align-items: center;
+
+}
+.panes{
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content:space-around;
+    align-self: center;
+
+}
+.tarjeta-producto{
+    background: white;
+    padding: 34px;
+    border-radius: 24px;
+    margin: 5px 10px;
+    border:1px solid rgba(60, 60, 60, 0.167);
+    cursor: pointer;
+
+}
+.tarjeta-producto p{
+    width: 400px;
+    color:gray;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    /* background-color: aqua; */
+}
+
+
+.img-producto{
+    
+    width: 400px;
+    height: 200px;
+
+}
+
+
+
+/* =====================SECCION PREPUPUESTO====================== */
+
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:rgba(245, 245, 245, 0.971);
+    padding: 50px;
+    width: 100%;
+    height: 100%;
+   
+
+
+}
+.formulario h1{
+    width: 600px;
+    height: 100px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color:rgba(220, 200, 175, 0.36);
+    border-radius: 10px;
+    font-size: 2em;
+    font-weight:700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: grey;
+    cursor: pointer;
+    transform: scale(0.5);
+    
+}
+.formulario h1:hover{
+    color: rgb(59, 42, 45);
+    background-color: rgba(180, 115, 115, 0.512);
+    transition: all 3s ease-in-out;
+}
+
+
+
+
+
+/* =====================SECCION CONTACTOS=============== */
+
+
+
+
+.contactos{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content:space-around;
+    background-color:#f1e3d853;
+    width: 100%;
+    height: 100%;
+   
+   
+
+}
+
+
+ .dirección h1{
+   text-transform: uppercase;
+   color: rgb(72, 61, 61);
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   letter-spacing: 1px;
+   padding: 8px; 
+   border: 1px solid rgba(170, 138, 138, 0.27);
+   border-radius: 10px;
+   text-align: center;
+   background-color: rgba(169, 145, 145, 0.184);
+   margin:20px 0;
+  
+     
+}
+.dirección p{
+    font-weight: 700;
+    background-color: rgba(169, 188, 202, 0.108);
+    padding: 20px;
+    margin: 10px 0;
+
+}
+.ubi-img img{
+    width: 600px;
+    height: 270px;
+    border: 2px solid rgba(128, 128, 128, 0.274);
+    margin: 50px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+
+}
+.ubi-img img:hover{
+    transition: all 0.5s ease-in-out;
+     transform: scale(0.8);
+}
+
+
+
+/*=================FOOTER==================== */
+
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color:rgba(210, 193, 170, 0.708) ;
+    padding: 30px;
+    
+
+   
+}
+
+.redes{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+   
+}
+.redes a{
+    text-decoration: none;
+    color: rgb(73, 65, 65);
+    transition: all 0.3s ease-in-out;
+
+    
+}
+.redes a:hover{
+    color:#d43e93a7;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.redes img{
+    width: 50px;
+    height: 50px;
+
+}
+
+.div-footer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 40px;
+    border-top: 1px solid black;
+    font-weight: 600;
+}
+
+
